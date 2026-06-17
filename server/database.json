@@ -1,0 +1,232 @@
+{
+  "users": [
+    {
+      "name": "manas gurde",
+      "email": "manasgurde43@gmail.com",
+      "password": "manasgurde1234",
+      "role": "JOB_SEEKER",
+      "id": "u1771431659230",
+      "resumeText": "Manas Gurde  Full Stack Developer | AI Enthusiast | Problem Solver  n   manas.gurde@example.com |   n   +91 98765 43210 |   n   linkedin.com/in/manasgurde |   n   Pune, India  Professional Summary  Dynamic and results-driven Full Stack Developer with over 3 years of experience designing, developing, and deploying scalable web applications. Skilled in JavaScript, React, Node.js, and Python, with a strong interest in Artificial Intelligence and Machine Learning. Adept at problem-solving, system design, and building user-centric solutions that drive business growth.  Technical Skills  Frontend   React.js, Next.js, Tailwind CSS, Redux Backend   Node.js, Express.js, Django, REST APIs Database   MongoDB, MySQL, Firebase Languages   JavaScript, Python, TypeScript, C++ Tools   Git, Docker, Postman, VS Code, Figma  Professional Experience  Software Developer | TechNova Solutions Pvt. Ltd. | Pune, India (2022 - Present)  - Developed and maintained full-stack web applications using React, Node.js, and MongoDB. - Designed scalable APIs and improved application performance by 35%. - Collaborated with cross-functional teams to deliver high-quality solutions under tight deadlines.  Web Developer Intern | CodeCrafters | Remote (2021 - 2022)  - Built responsive UI components and contributed to open-source React libraries. - Automated deployment pipelines using GitHub Actions and Docker.  Education  Bachelor of Technology in Computer Science  Pune Institute of Technology, 2018 - 2022 CGPA: 8.7/10  Key Projects  AI Mock Interview Platform  - Developed an interactive platform where users can simulate job interviews using AI-generated questions. - Integrated real-time speech analysis and feedback system.  Expense Tracker App  - Created a cross-platform app for managing personal finances using React Native and Firebase. - Implemented authentication and data visualization dashboards.\n\nAchievements  - Winner, Hackathon 2023 organized by DevNation. - Published research paper on “AI-driven Career Simulation” in IJERT Journal. - Received Employee of the Month (Feb 2024) at TechNova.\n\n"
+    },
+    {
+      "name": "mohit mandloi",
+      "email": "mohitm@gmail.com",
+      "password": ",*GVy8$xzwX*",
+      "role": "JOB_SEEKER",
+      "id": "u1771523479810",
+      "resumeText": "MOHIT SHARMA\nEmail: [mohit.sharma.dev@gmail.com](mailto:mohit.sharma.dev@gmail.com)\nPhone: +91-9876543210\nLocation: Raipur, Chhattisgarh, India\nLinkedIn: linkedin.com/in/mohitsharma-dev\nGitHub: github.com/mohitsharma\n\nPROFESSIONAL SUMMARY\nMotivated Computer Science graduate with strong skills in web development, data structures, and backend systems. Passionate about building scalable applications and learning modern technologies.\n\nEDUCATION\nB.Tech in Computer Science Engineering\nXYZ Institute of Technology, Raipur\n2021 – 2025 | CGPA: 8.4/10\n\nTECHNICAL SKILLS\nLanguages: Java, Python, JavaScript, C++\nFrontend: HTML, CSS, React.js\nBackend: Node.js, Express.js\nDatabase: MongoDB, MySQL\nTools: Git, VS Code, Postman\n\nPROJECTS\n\n1. AI Resume Analyzer\n\n* Built an AI-based resume screening system using Node.js and OpenAI API\n* Improved resume-job matching accuracy by 30%\n\n2. Spotify Clone Web App\n\n* Developed a music player with playlist and audio controls using JavaScript\n* Integrated API for song streaming\n\nINTERNSHIP\nWeb Development Intern – TechNova Solutions (May 2024 – July 2024)\n\n* Developed responsive UI components using React\n* Optimized website loading speed by 25%\n\nCERTIFICATIONS\n\n* Full Stack Web Development – Udemy\n* Data Structures & Algorithms – Coursera\n\nACHIEVEMENTS\n\n* Finalist in National Level Hackathon 2024\n* 5⭐ in Java on coding platforms\n\nHOBBIES\nCoding, Gaming, Tech Blogging\n"
+    },
+    {
+      "name": "lalit prasad",
+      "email": "lalitprasad@gmail.com",
+      "password": "lalitp123",
+      "role": "RECRUITER",
+      "id": "u1771523515303"
+    },
+    {
+      "name": "lalit",
+      "email": "lalitprasad34@gamil.com",
+      "password": "lalitpr123#",
+      "role": "RECRUITER",
+      "id": "u1771577525300"
+    },
+    {
+      "name": "joy",
+      "email": "joyban12@gmail.com",
+      "password": "v8G;(m*9PJCZ",
+      "role": "JOB_SEEKER",
+      "id": "u1771696976073"
+    },
+    {
+      "name": "lalit prasad gond",
+      "email": "lalitp13@gmail.com",
+      "password": "lalitprasad1234",
+      "role": "RECRUITER",
+      "id": "u1771697498310"
+    },
+    {
+      "name": "joy verma",
+      "email": "joyban48@gmail.com",
+      "password": "joybann12345",
+      "role": "JOB_SEEKER",
+      "id": "u1771697975849",
+      "resumeText": "JOY VERMA\nEmail: [joy.verma@gmail.com](mailto:joy.verma@gmail.com)\nPhone: +91-9123456780\nLocation: Bilaspur, Chhattisgarh, India\nLinkedIn: linkedin.com/in/joyverma\nPortfolio: joyverma.dev\n\nPROFESSIONAL SUMMARY\nCreative Frontend Developer specializing in modern UI/UX design and interactive web applications. Strong knowledge of responsive design and user-centered development.\n\nEDUCATION\nBCA (Bachelor of Computer Applications)\nABC College, Bilaspur\n2022 – 2025 | CGPA: 8.7/10\n\nTECHNICAL SKILLS\nLanguages: JavaScript, HTML, CSS, TypeScript\nFrameworks: React.js, Tailwind CSS\nDesign Tools: Figma, Adobe XD\nVersion Control: Git, GitHub\n\nPROJECTS\n\n1. E-Commerce Website UI\n\n* Designed a responsive shopping platform using React and Tailwind\n* Implemented cart and product filtering features\n\n2. Portfolio Website\n\n* Built a personal portfolio with animations and dark mode support\n* Improved UI performance and accessibility\n\nINTERNSHIP\nFrontend Developer Intern – WebSpark Pvt Ltd (Jan 2024 – Apr 2024)\n\n* Created reusable UI components\n* Collaborated with backend team for API integration\n\nCERTIFICATIONS\n\n* UI/UX Design Fundamentals – Google\n* React Developer Certification – Meta\n\nACHIEEMENTS\n\n* Won Best UI Design Award in College Tech Fest\n* Completed 20+ frontend mini projects\n\nHOBBIES\nDesigning, Photography, Learning new UI trends\n"
+    },
+    {
+      "name": "yogesh shrivastava",
+      "email": "yogeshs@gmail.com",
+      "password": "yogesh1234@",
+      "role": "JOB_SEEKER",
+      "id": "u1771698107960",
+      "resumeText": "YOGESH PATEL\nEmail: [yogesh.patel.tech@gmail.com](mailto:yogesh.patel.tech@gmail.com)\nPhone: +91-9988776655\nLocation: Nagpur, Maharashtra, India\nLinkedIn: linkedin.com/in/yogeshpatel\nGitHub: github.com/yogeshpatel\n\nPROFESSIONAL SUMMARY\nDetail-oriented Backend Developer with expertise in APIs, databases, and cloud-based applications. Strong problem-solving skills and experience in building secure backend systems.\n\nEDUCATION\nB.Tech in Information Technology\nNational Engineering College, Nagpur\n2021 – 2025 | CGPA: 8.2/10\n\nTECHNICAL SKILLS\nLanguages: Python, Java, SQL\nBackend: Django, Node.js, Express\nDatabase: PostgreSQL, MongoDB\nCloud: AWS, Firebase\nTools: Docker, Git, Postman\n\nPROJECTS\n\n1. Job Portal with AI Matching\n\n* Developed REST APIs for resume and job matching\n* Implemented JWT authentication and MongoDB storage\n\n2. REST API for Task Manager\n\n* Built secure CRUD APIs using Django Rest Framework\n* Added role-based access control\n\nINTERNSHIP\nBackend Developer Intern – CodeMatrix (Jun 2024 – Aug 2024)\n\n* Designed scalable APIs\n* Reduced server response time by 35%\n\nCERTIFICATIONS\n\n* Python for Backend Development – Coursera\n* AWS Cloud Practitioner – Amazon\n\nACHIEVEMENTS\n\n* Solved 300+ coding problems on coding platforms\n* Top 10 in Inter-College Coding Competition\n\nHOBBIES\nProblem Solving, Chess, Reading Tech Blogs\n"
+    },
+    {
+      "name": "naman gupta",
+      "email": "namang@gmail.com",
+      "password": "namang1234#",
+      "role": "JOB_SEEKER",
+      "id": "u1771698239301",
+      "resumeText": "NAMAN GUPTA\nEmail: [naman.gupta.ml@gmail.com](mailto:naman.gupta.ml@gmail.com)\nPhone: +91-9012345678\nLocation: Delhi, India\nLinkedIn: linkedin.com/in/namangupta\nGitHub: github.com/namangupta\n\nPROFESSIONAL SUMMARY\nAspiring Machine Learning Engineer with hands-on experience in data analysis, AI models, and deep learning. Passionate about AI-driven solutions and data science.\n\nEDUCATION\nB.Tech in Artificial Intelligence & Data Science\nDelhi Technical University\n2021 – 2025 | CGPA: 8.6/10\n\nTECHNICAL SKILLS\nLanguages: Python, R\nLibraries: NumPy, Pandas, Scikit-learn, TensorFlow\nData Visualization: Matplotlib, Seaborn\nTools: Jupyter Notebook, Google Colab\n\nPROJECTS\n\n1. AI Resume Matcher\n\n* Built ML model to match resumes with job descriptions\n* Achieved 85% matching accuracy\n\n2. House Price Prediction Model\n\n* Developed regression model using Scikit-learn\n* Performed feature engineering and data preprocessing\n\nINTERNSHIP\nData Science Intern – DataMind Analytics (May 2024 – July 2024)\n\n* Worked on real-world datasets\n* Created predictive models for business insights\n\nCERTIFICATIONS\n\n* Machine Learning Specialization – Coursera\n* Data Science with Python – IBM\n\nACHIEVEMENTS\n\n* Published research paper on AI-based recommendation systems\n* Kaggle Competition Participant\n\nHOBBIES\nAI Research, Data Analysis, Tech Videos\n"
+    },
+    {
+      "name": "ankit sing",
+      "email": "ankits@gmail.com",
+      "password": "ankits4321@",
+      "role": "JOB_SEEKER",
+      "id": "u1771698400343",
+      "resumeText": "ANKIT SINGH\nEmail: [ankit.singh.dev@gmail.com](mailto:ankit.singh.dev@gmail.com)\nPhone: +91-9876501234\nLocation: Bhopal, Madhya Pradesh, India\nLinkedIn: linkedin.com/in/ankitsingh\nPortfolio: ankitsingh.dev\n\nPROFESSIONAL SUMMARY\nFull Stack Developer with experience in building modern web applications using MERN stack. Strong understanding of both frontend and backend development.\n\nEDUCATION\nB.Tech in Computer Science\nRK Engineering College, Bhopal\n2021 – 2025 | CGPA: 8.1/10\n\nTECHNICAL SKILLS\nLanguages: JavaScript, Java, Python\nFrontend: React.js, HTML, CSS, Bootstrap\nBackend: Node.js, Express.js\nDatabase: MongoDB, MySQL\nTools: Git, VS Code, Docker\n\nPROJECTS\n\n1. Full Stack Music Streaming App\n\n* Developed Spotify-like app with playlist and audio features\n* Implemented secure login and music API integration\n\n2. Online Resume Builder\n\n* Created dynamic resume generator with PDF export\n* Used React and Node.js backend\n\nINTERNSHIP\nFull Stack Developer Intern – DevCore Technologies (Jan 2024 – June 2024)\n\n* Built end-to-end web applications\n* Integrated APIs and optimized database queries\n\nCERTIFICATIONS\n\n* MERN Stack Development – Udemy\n* Java Programming – Oracle Academy\n\nACHIEVEMENTS\n\n* Built 10+ full stack projects\n* Active contributor on GitHub\n\nHOBBIES\nCoding, Gym, Learning New Technologies\n"
+    },
+    {
+      "name": "yogesh",
+      "email": "yogesh@gmail.com",
+      "password": "123456789",
+      "role": "JOB_SEEKER",
+      "id": "u1781689260567",
+      "resumeText": "MANAS GURDE  +91 6263400449   |   manasgurde45@gmail.com   |   Gwalior, Madhya Pradesh   |   linkedin.com/in/manas - gurde -  b39596408   |   github.com/manasgurde21  PROFESSIONAL SUMMARY  Motivated   Full Stack Developer and AI enthusiast with hands - on experience building AI - powered web applications  and machine learning solutions. Proficient in React, Node.js, PostgreSQL, Python, and REST APIs. Demonstrates  strong capability in scalable web developmen t, AI integration, and delivering user - centric software solutions.  TECHNICAL SKILLS  Languages   JavaScript, Python, C++  Frontend   React.js, HTML, CSS, Tailwind CSS  Backend   Node.js, Express.js  Database   PostgreSQL, Supabase  Tools   Git, GitHub, VS Code  Other   REST APIs, Authentication, AI Integration  PROJECTS  AI - Based Job Portal  •   Developed an AI - powered job portal featuring intelligent job matching and resume - based recommendations.  •   Built a responsive frontend using React.js and Tailwind CSS; implemented backend APIs with Node.js and  Express.js.  Credit Card Fraud Detection System  •   Built a machine learning model to identify fraudulent credit card transactions using Python.  •   Conducted data preprocessing, model training, and evaluation to optimize fraud detection accuracy.  AI SaaS Application  •   Developed a scalable AI - powered SaaS platform utilizing a modern full - stack framework and high - concurrency  backend infrastructure.  EDUCATION  B.Tech   –   Computer Science Engineering  Madhav Institute of Technology and Science, Gwalior |   Expected: 2027 | CGPA: 7.69  CERTIFICATIONS  •   LinkedIn Learning   –   Generative AI   Certification  •   IBM   –   Prompt Engineering Certification  •   NVIDIA Deep Learning Institute   –   Fundamentals of Deep Learning  •   HackerRank   –   SQL (Advanced)  •   NPTEL   –   User - Centric Computing for Human - Computer Interaction\n\n"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j1",
+      "title": "Senior Frontend Engineer",
+      "company": "TechCorp",
+      "location": "Remote",
+      "salary": "$120k - $150k",
+      "type": "Full-time",
+      "postedDate": "2023-10-25",
+      "recruiterId": "r1",
+      "description": "We are looking for a Senior Frontend Engineer.",
+      "requirements": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": "j2",
+      "title": "Full Stack Developer",
+      "company": "InnovateAI",
+      "location": "San Francisco, CA",
+      "salary": "$130k - $160k",
+      "type": "Full-time",
+      "postedDate": "2023-10-24",
+      "recruiterId": "r2",
+      "description": "Join our AI team to build the next generation of generative AI tools.",
+      "requirements": [
+        "Python",
+        "React",
+        "FastAPI"
+      ]
+    },
+    {
+      "title": "web development",
+      "company": "TATA",
+      "location": "NOIDA",
+      "salary": "$100-$200",
+      "description": "work hard get hard",
+      "type": "Full-time",
+      "recruiterId": "u1771523515303",
+      "requirements": [
+        "react",
+        "TypeScript",
+        "TailwindCSS",
+        "JAVA",
+        "JavaScript",
+        "node.js",
+        "next.js"
+      ],
+      "id": "j1771523630833",
+      "postedDate": "2026-02-19T17:53:50.833Z"
+    },
+    {
+      "title": "web developer",
+      "company": "TATA",
+      "location": "noida",
+      "salary": "$100-$200",
+      "description": "eork 9 to 5",
+      "type": "Full-time",
+      "recruiterId": "u1771577525300",
+      "requirements": [
+        "react",
+        "python"
+      ],
+      "id": "j1771577575301",
+      "postedDate": "2026-02-20T08:52:55.301Z"
+    },
+    {
+      "title": "web developer",
+      "company": "boat",
+      "location": "chandni chok, Delhi",
+      "salary": "$100-$200",
+      "description": "As a Web Developer, you will bridge the gap between design and technology by building responsive, high-performance web applications. You are responsible for writing clean, scalable code (HTML, CSS, JS), integrating seamless APIs, and ensuring a flawless user experience across all devices. Your goal is to transform complex business requirements into fast, secure, and visually stunning digital products.",
+      "type": "Full-time",
+      "recruiterId": "u1771697498310",
+      "requirements": [
+        "react",
+        "TypeScript",
+        "TailwindCSS",
+        "JavaScript"
+      ],
+      "id": "j1771697838292",
+      "postedDate": "2026-02-21T18:17:18.292Z"
+    }
+  ],
+  "applications": [
+    {
+      "jobId": "j1771523630833",
+      "userId": "u1771523479810",
+      "matchScore": 85,
+      "id": "a1771523834165",
+      "status": "Applied",
+      "appliedDate": "2026-02-19"
+    },
+    {
+      "jobId": "j1771697838292",
+      "userId": "u1771523479810",
+      "matchScore": 75,
+      "id": "a1771697881528",
+      "status": "Applied",
+      "appliedDate": "2026-02-21"
+    },
+    {
+      "jobId": "j1771697838292",
+      "userId": "u1771697975849",
+      "matchScore": 88,
+      "id": "a1771698026499",
+      "status": "Applied",
+      "appliedDate": "2026-02-21"
+    },
+    {
+      "jobId": "j1771697838292",
+      "userId": "u1771698107960",
+      "matchScore": 40,
+      "id": "a1771698177433",
+      "status": "Applied",
+      "appliedDate": "2026-02-21"
+    },
+    {
+      "jobId": "j1771697838292",
+      "userId": "u1771698239301",
+      "matchScore": 5,
+      "id": "a1771698322400",
+      "status": "Applied",
+      "appliedDate": "2026-02-21"
+    },
+    {
+      "jobId": "j1771697838292",
+      "userId": "u1771698400343",
+      "matchScore": 0,
+      "id": "a1771698421191",
+      "status": "Applied",
+      "appliedDate": "2026-02-21"
+    },
+    {
+      "jobId": "j1771697838292",
+      "userId": "u1772803873354",
+      "matchScore": 75,
+      "id": "a1773555822345",
+      "status": "Applied",
+      "appliedDate": "2026-03-15"
+    }
+  ]
+}
